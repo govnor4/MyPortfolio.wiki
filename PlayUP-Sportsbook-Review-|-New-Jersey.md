@@ -1,0 +1,1 @@
+[PlayUp Sportsbook Review l New Jersey](https://docs.google.com/document/d/18p6s8RwYmlAdxxqJuDaqy7VEvuPE8-t4TvPY2x_zK7Y/edit#heading=h.z4meznaqo0ty)
